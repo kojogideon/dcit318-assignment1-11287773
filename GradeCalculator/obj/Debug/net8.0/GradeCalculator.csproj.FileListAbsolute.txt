@@ -1,0 +1,15 @@
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/bin/Debug/net8.0/GradeCalculator
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/bin/Debug/net8.0/GradeCalculator.deps.json
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/bin/Debug/net8.0/GradeCalculator.runtimeconfig.json
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/bin/Debug/net8.0/GradeCalculator.dll
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/bin/Debug/net8.0/GradeCalculator.pdb
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.AssemblyInfoInputs.cache
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.AssemblyInfo.cs
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.csproj.CoreCompileInputs.cache
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.sourcelink.json
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.dll
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/refint/GradeCalculator.dll
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.pdb
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/GradeCalculator.genruntimeconfig.cache
+/workspaces/dcit318-assignment1-11287773/GradeCalculator/obj/Debug/net8.0/ref/GradeCalculator.dll
